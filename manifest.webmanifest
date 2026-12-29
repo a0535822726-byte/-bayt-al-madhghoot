@@ -1,0 +1,12 @@
+{
+  "name": "بيت المضغوط",
+  "short_name": "بيت المضغوط",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f0e5",
+  "theme_color": "#24150f",
+  "description": "قائمة طعام وطلبات بيت المضغوط في عتق، شبوة."
+}
